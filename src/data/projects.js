@@ -570,9 +570,17 @@ Key Features:
   },
   {
     id: 'dental-clinic-software',
-    title: 'Dental Clinic Management System',
+    title: 'Dental Clinic Management System (DentX)',
     description: 'A robust, offline-first practice management solution designed for dental clinics. Features fault-tolerant LAN synchronization between doctors and receptionists without requiring internet access.',
-    image: '/images/placeholders/dental-app.jpg',
+    longDescription: `DentX is a comprehensive, offline-first dental clinic management system built to streamline daily clinical and administrative operations. Engineered for reliability even without internet connectivity, it enables seamless real-time LAN synchronization between doctors, receptionists, and clinic workstations.
+
+Key Features:
+• Offline-First & LAN Sync: Fault-tolerant local database architecture with real-time synchronization across devices on the local network.
+• Patient Electronic Health Records (EHR): Complete patient profiles, dental notes, clinical files, and treatment chronology.
+• Appointment Scheduling: Visual calendar and quick appointment creation for managing daily clinic flow.
+• Prescription Editor: Built-in prescription editor for generating and managing patient prescriptions.
+• Financial & Expense Tracking: Daily payment tracking, billing, and clinic expense management.`,
+    image: '/media/projects/dentx/dashboard.png',
     technologies: ['Flutter', 'Dart', 'Local Database', 'LAN Networking', 'Data Synchronization', 'Desktop App'],
     features: [
       'Fully offline-capable architecture',
@@ -583,8 +591,212 @@ Key Features:
       'Financial reporting and billing'
     ],
     github: '', // Private Repository
+    liveDemo: 'https://www.dentx-health.com/',
+    featured: true,
+    media: [
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/dashboard.png',
+        thumbnail: '/media/projects/dentx/dashboard.png',
+        caption: 'Dashboard Overview'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/patients_liste.png',
+        thumbnail: '/media/projects/dentx/patients_liste.png',
+        caption: 'Patients List'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/patient_detailles.png',
+        thumbnail: '/media/projects/dentx/patient_detailles.png',
+        caption: 'Patient Details'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/patient_rendez_vous.png',
+        thumbnail: '/media/projects/dentx/patient_rendez_vous.png',
+        caption: 'Patient Appointments'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/cree_rendez_vous.png',
+        thumbnail: '/media/projects/dentx/cree_rendez_vous.png',
+        caption: 'Create Appointment'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/chronologie.png',
+        thumbnail: '/media/projects/dentx/chronologie.png',
+        caption: 'Chronology & Timeline'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/note_dentaires.png',
+        thumbnail: '/media/projects/dentx/note_dentaires.png',
+        caption: 'Dental Notes'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/editeur_ordonnance.png',
+        thumbnail: '/media/projects/dentx/editeur_ordonnance.png',
+        caption: 'Prescription Editor'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/fichier_cliniques.png',
+        thumbnail: '/media/projects/dentx/fichier_cliniques.png',
+        caption: 'Clinical Files'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/depenses.png',
+        thumbnail: '/media/projects/dentx/depenses.png',
+        caption: 'Expenses Management'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/payment_jour.png',
+        thumbnail: '/media/projects/dentx/payment_jour.png',
+        caption: 'Daily Payments'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/LAN_settings.png',
+        thumbnail: '/media/projects/dentx/LAN_settings.png',
+        caption: 'LAN Synchronization Settings'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/dentx/notifications_settings.png',
+        thumbnail: '/media/projects/dentx/notifications_settings.png',
+        caption: 'Notifications Settings'
+      }
+    ]
+  },
+  {
+    id: 'simapexo',
+    title: 'Simapexo',
+    description: 'A modern web platform for Simapexo, showcasing products and services with a clean, responsive user interface.',
+    longDescription: `Simapexo is a modern web platform designed to present products and services through a clean, fast, and responsive interface. Built with a focus on clarity and usability, it provides visitors with an intuitive browsing experience across desktop and mobile devices.
+
+Key Features:
+• Product & Service Showcase: Structured presentation of offerings with clear visual hierarchy.
+• Responsive Design: Seamless layout adaptation across desktop, tablet, and mobile screens.
+• Modern UI/UX: Clean navigation and accessible interface components.`,
+    image: '/media/projects/simapexo/image.png',
+    technologies: ['Web Platform', 'Responsive Design', 'Modern UI'],
+    features: [
+      'Product & service showcase',
+      'Responsive multi-device layout',
+      'Clean navigation and user experience'
+    ],
+    github: '',
+    liveDemo: 'https://simapexo.com/',
+    featured: true,
+    media: [
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image.png',
+        thumbnail: '/media/projects/simapexo/image.png',
+        caption: 'Simapexo Overview'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy.png',
+        thumbnail: '/media/projects/simapexo/image%20copy.png',
+        caption: 'Simapexo Interface 2'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%202.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%202.png',
+        caption: 'Simapexo Interface 3'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%203.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%203.png',
+        caption: 'Simapexo Interface 4'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%204.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%204.png',
+        caption: 'Simapexo Interface 5'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%205.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%205.png',
+        caption: 'Simapexo Interface 6'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%206.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%206.png',
+        caption: 'Simapexo Interface 7'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%207.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%207.png',
+        caption: 'Simapexo Interface 8'
+      },
+      {
+        type: 'screenshot',
+        url: '/media/projects/simapexo/image%20copy%208.png',
+        thumbnail: '/media/projects/simapexo/image%20copy%208.png',
+        caption: 'Simapexo Interface 9'
+      }
+    ]
+  },
+  {
+    id: 'onacommerce',
+    title: 'OnaCommerce — Multi-Store E-Commerce Platform',
+    description: 'A multi-store e-commerce platform designed to make it easy to create a store and easy to start selling online.',
+    longDescription: `OnaCommerce is a multi-store e-commerce platform built to lower the barrier to entry for online merchants. It empowers entrepreneurs and businesses to launch their own online storefronts quickly and start selling with minimal setup.
+
+Key Features:
+• Easy Store Creation: Streamlined onboarding flow so merchants can set up and launch a store in minutes.
+• Multi-Store Architecture: Manage multiple independent storefronts from a unified platform.
+• Product & Order Management: Intuitive tools for listing products, tracking orders, and managing inventory.
+• Ready to Sell: Built-in storefront experience optimized for fast customer checkout.`,
+    image: '/images/placeholders/onacommerce.jpg',
+    technologies: ['React', 'Next.js', 'Multi-Store', 'E-Commerce', 'Tailwind CSS'],
+    features: [
+      'Easy store creation and setup',
+      'Multi-store management',
+      'Product & order management',
+      'Fast onboarding to start selling'
+    ],
+    github: '',
+    liveDemo: 'https://profit-main.vercel.app',
+    featured: true,
+    media: []
+  },
+  {
+    id: 'doyon-app',
+    title: 'Doyon — Debt, Project & Partner Finance Manager',
+    description: 'A financial management app for organizing debts, projects, and partners, and calculating income and expenses (تنظيم الديون والمشاريع والشركاء وحساب المداخيل والمخاريج).',
+    longDescription: `Doyon is a practical financial management application designed for individuals and small businesses to organize debts, manage projects and partners, and accurately track income and expenses (تنظيم الديون والمشاريع والشركاء وحساب المداخيل والمخاريج).
+
+Key Features:
+• Debt Organization (تنظيم الديون): Keep clear records of receivables, payables, and payment statuses.
+• Projects & Partners (المشاريع والشركاء): Track financial activity per project and manage partner shares transparently.
+• Income & Expenses (حساب المداخيل والمخاريج): Log daily revenues and expenses with automatic balance calculations.
+• Financial Clarity: Simple, structured summaries to monitor overall cash flow at a glance.`,
+    image: '/images/placeholders/doyon.jpg',
+    technologies: ['Financial Management', 'Debt Tracking', 'Project Accounting', 'Partner Management'],
+    features: [
+      'Debt tracking & organization (تنظيم الديون)',
+      'Project & partner management (إدارة المشاريع والشركاء)',
+      'Income & expense calculation (حساب المداخيل والمخاريج)',
+      'Clear financial summaries'
+    ],
+    github: '',
     liveDemo: '',
     featured: true,
-    media: [] // User to add screenshots later
+    media: []
   }
 ]; 
